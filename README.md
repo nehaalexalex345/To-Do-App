@@ -1,16 +1,121 @@
-# React + Vite
+# 📝 To-Do App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and user-friendly To-Do application built using React.  
+This application helps users manage their daily tasks by adding, updating, completing, and deleting tasks efficiently.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- ✅ Add new tasks
+- ✏️ Edit existing tasks
+- 🗑️ Delete tasks
+- ☑️ Mark tasks as completed
+- 📋 Manage daily activities easily
+- 🎨 Simple and clean user interface
+- 📱 Responsive design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React JS
+- JavaScript
+- HTML
+- CSS
+- Vite
+
+
+## 📸 Screenshots
+
+### Home Page
+
+![Home Page](screenshots/home.png)
+
+
+### Task Management
+
+![Task Management](screenshots/img2.png)
+
+
+### Completed Tasks
+
+![Completed Tasks](screenshots/img3.png)
+
+
+
+## ⚙️ Installation & Setup
+
+Follow these steps to run the project locally.
+
+
+### Clone the repository
+
+```bash
+git clone https://github.com/nehaalexalex345/To-Do-App.git
+```
+
+
+### Navigate to the project folder
+
+```bash
+cd To-Do-App
+```
+
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+
+### Start the development server
+
+```bash
+npm run dev
+```
+
+
+The application will open in your browser.
+
+
+
+## 📂 Project Structure
+
+```
+To-Do-App
+│
+├── src
+│   ├── components
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── public
+│
+├── screenshots
+│   ├── home.png
+│   ├── img2.png
+│   └── img3.png
+│
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+
+## 🔮 Future Improvements
+
+- Add local storage support
+- Add task deadlines
+- Add task categories
+- Improve UI design
+- Add user authentication
+- Add database support
+
+
+## 👩‍💻 Author
+
+**Neha Alex**
+
+GitHub:
+https://github.com/nehaalexalex345
